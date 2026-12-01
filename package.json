@@ -50,5 +50,10 @@
   ],
   "publishConfig": {
     "access": "public"
+  },
+  "overrides": {
+    "follow-redirects": "1.16.3",
+    "brace-expansion@>=4.0.0 <5.0.12": "5.0.12",
+    "cross-spawn@>=7.0.0 <7.1.0": "7.1.0"
   }
 }
